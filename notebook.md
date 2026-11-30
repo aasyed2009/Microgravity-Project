@@ -76,4 +76,15 @@ I haven't heard back about the AWG.
 Biggest problem: school got busy and I lost a week.
 Plan: do a little each day instead of waiting for a big block of time.
 
+More Articles: 
+
+1. Angelos et al. 2021, Astrobiology (the paper behind OSD-321)
+
+This paper tested whether the UPR stress pathway controls how plants change their genes in space. Going to space changed the activity of hundreds of stress genes. On Earth the UPR-mutant plants had different gene activity than normal plants, but in space the two types looked mostly the same. The authors think space turns on other pathways that cover for the missing UPR genes.
+
+2. Zhou, Ferl and Paul 2024, npj Microgravity (the paper behind OSD-678)
+
+This paper looked at how light changes a plant's gene response to space. Leaves changed many more genes than root tips. Normal plants grown in light changed about 10 times more genes than plants grown in the dark. Few genes changed in both light and dark, and the light, defense and stress pathways went in opposite directions depending on the light.
+
+
 
