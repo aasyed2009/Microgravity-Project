@@ -39,3 +39,41 @@ More Articles:
 5. https://pmc.ncbi.nlm.nih.gov/articles/PMC5491145/
 
 
+Nov 15, 2026 – Dr. Barker's advice
+
+Dr. Richard Barker (Purdue) said he will mentor me. Dr. Gilroy introduced us. Dr. Barker helped run the big NASA plant meta-analysis I read.
+
+What he told me:
+
+- Start with the processed files that NASA already made.
+- Redoing the raw data adds extra work I don't need yet.
+- Look at groups of genes, like stress genes or cell wall genes.
+- Don't just look at one gene at a time.
+- Do a clean job on my 3 datasets (OSD-321, OSD-480, OSD-678).
+- A small project done well is better than a big messy one.
+- I can pick one factor, like light, and see which pathways go with it.
+- Plants from different missions often don't respond the same way.
+- Showing what is different is still useful.
+- Keep doing GL4U, but R is not required. Email him when I get stuck on my first coding problem.
+
+My question might change. It may now be "which pathways are the same and which are different across my 3 missions?"
+
+What worked:
+
+I picked 3 datasets and wrote an entry for each.
+I found a mentor, Dr. Barker.
+I read the meta-analysis and the review. 
+I learned that how a study is run can matter as much as spaceflight.
+
+What's still open:
+
+I'm behind on GL4U (Modules 2 and 3).
+I need to write my one-paragraph question.
+I haven't looked at any real data in R yet.
+7 mentors haven't replied, so I should follow up once.
+I haven't heard back about the AWG.
+
+Biggest problem: school got busy and I lost a week.
+Plan: do a little each day instead of waiting for a big block of time.
+
+
