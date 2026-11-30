@@ -19,3 +19,23 @@ In this article, the scientists acknowledged the fact that plants in spaceflight
 
 2. https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2022.964657/full - 
 This article is more review and the scientists didn't run their own experiments, but they instead gathered a bunch of different studies on how genes change when there is less gravity, and then measured which patterns showed up the most. They were trying to answer whether plants responded in terms of their genes, turning on and off in space and what was missing in the research. They found that the changes in the plants stress responses were the most common factor. Also they found that different varieties of the plant respond differently, for example, their leaves and roots had different gene changes, making it hard to tell whether a changes from micro gravity or from possible equipment, error. Things the scientists said are still unknown or missing: how the response unfolds over time, what happens in plants other than Arabidopsis (only three studies used other plants), and tissue-specific changes, since most studies used whole seedlings.
+
+My data sets:
+
+
+
+OSD-321: From SpaceX-12 in 2017, Studied Stress reponse in plant cells (UPR), can compare in space vs on the ground, 44 samples, RNA-seq
+
+OSD-480: From SpaceX-13 in 2017-2018, Studied how plants sense gravity, can compare reaction in microgravity vs. 1g (centrifuge) or normal plant vs pgm-1 mutant, 400 samples, RNA-seq
+
+OSD-678: From SpaceX-3 in 2014, Studied how light changes the plant's response in space, can compare light vs. dark effect in 3 plant types, 36 samples, RNA-seq
+
+
+
+More Articles:
+
+3. https://pmc.ncbi.nlm.nih.gov/articles/PMC7987364/
+4. https://pmc.ncbi.nlm.nih.gov/articles/PMC11303767/
+5. https://pmc.ncbi.nlm.nih.gov/articles/PMC5491145/
+
+
